@@ -190,6 +190,7 @@
 - [Flask-SeaSurf](https://github.com/maxcountryman/flask-seasurf/) - Cross-site request forgery (CSRF) prevention.
 - [Flask-Talisman](https://github.com/wntrblm/flask-talisman) - HTTPS and security headers.
 - [secure](https://github.com/TypeError/secure) - A lightweight library for defining and applying HTTP security headers consistently in Flask applications.
+- [authzmap](https://github.com/sathew1337/authzmap) - Lists every route of a Flask app, including blueprints and Flask-AppBuilder views, with the authorization that guards it.
 
 ### Task Queues
 
