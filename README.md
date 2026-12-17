@@ -201,6 +201,7 @@
 ### Utils
 
 - [Apitally](https://github.com/apitally/apitally-py) - API monitoring, analytics, and request logging for Flask.
+- [Dishka](https://github.com/reagento/dishka) - Dependency injection framework with scopes, providers and a Flask integration.
 - [Flask-Babel](https://github.com/python-babel/flask-babel) - Support for internationalization (i18n) and localization (l10n).
 - [Flask-File-Upload](https://github.com/joegasewicz/flask-file-upload) - Easy file uploads.
 - [Flask-FlatPages](https://pythonhosted.org/Flask-FlatPages/) - Provides flat static pages based on text files.
