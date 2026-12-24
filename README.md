@@ -45,6 +45,7 @@
 ### Admin
 
 - [Flask-Admin](https://github.com/pallets-eco/flask-admin) - Functional admin panel that provides a user interface for managing data based on your models.
+- [flask-admin-plandalf](https://github.com/plandalf/flask-admin-plandalf) - Flask-Admin fields for adding a Plandalf buy button, embedded checkout or countdown timer to a page.
 
 ### APIs
 
